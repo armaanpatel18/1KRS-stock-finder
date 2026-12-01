@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:51:06.794Z",
+  "updated_at": "2026-12-01T20:18:56.991Z",
   "timezone": "Asia/Kolkata",
   "market": "NSE",
   "provider": "NSE chart data via stock-nse-india",
@@ -175,7 +175,7 @@
     {
       "symbol": "BEL",
       "signal": "UNAVAILABLE",
-      "reason": "No 15m chart data returned",
+      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -305,7 +305,7 @@
     {
       "symbol": "RELIANCE",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
