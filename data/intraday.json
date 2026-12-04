@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:29:25.275Z",
+  "updated_at": "2026-12-04T03:50:52.204Z",
   "timezone": "Asia/Kolkata",
   "market": "NSE",
   "provider": "NSE chart data via stock-nse-india",
@@ -19,7 +19,7 @@
     {
       "symbol": "TCS",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -305,7 +305,7 @@
     {
       "symbol": "RELIANCE",
       "signal": "UNAVAILABLE",
-      "reason": "No 15m chart data returned",
+      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -461,7 +461,7 @@
     {
       "symbol": "NTPC",
       "signal": "UNAVAILABLE",
-      "reason": "No 15m chart data returned",
+      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
       "price": null,
       "quote_price": null,
       "ema20": null,
