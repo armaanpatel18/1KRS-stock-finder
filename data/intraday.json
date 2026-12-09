@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:53:51.647Z",
+  "updated_at": "2026-12-09T15:52:34.027Z",
   "timezone": "Asia/Kolkata",
   "market": "NSE",
   "provider": "NSE chart data via stock-nse-india",
@@ -149,7 +149,7 @@
     {
       "symbol": "ITC",
       "signal": "UNAVAILABLE",
-      "reason": "No 15m chart data returned",
+      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
       "price": null,
       "quote_price": null,
       "ema20": null,
