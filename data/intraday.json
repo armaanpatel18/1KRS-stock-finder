@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:44:53.996Z",
+  "updated_at": "2026-12-21T10:00:03.609Z",
   "timezone": "Asia/Kolkata",
   "market": "NSE",
   "provider": "NSE chart data via stock-nse-india",
@@ -45,7 +45,7 @@
     {
       "symbol": "INFY",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -71,7 +71,7 @@
     {
       "symbol": "HDFCBANK",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -97,7 +97,7 @@
     {
       "symbol": "ICICIBANK",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -123,7 +123,7 @@
     {
       "symbol": "SBIN",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -149,7 +149,7 @@
     {
       "symbol": "ITC",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -227,7 +227,7 @@
     {
       "symbol": "SUNPHARMA",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -253,7 +253,7 @@
     {
       "symbol": "MARUTI",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -279,7 +279,7 @@
     {
       "symbol": "HINDUNILVR",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -305,7 +305,7 @@
     {
       "symbol": "RELIANCE",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -331,7 +331,7 @@
     {
       "symbol": "BHARTIARTL",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
@@ -357,7 +357,7 @@
     {
       "symbol": "AXISBANK",
       "signal": "UNAVAILABLE",
-      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
+      "reason": "No 15m chart data returned",
       "price": null,
       "quote_price": null,
       "ema20": null,
