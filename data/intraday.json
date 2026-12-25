@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:48:45.421Z",
+  "updated_at": "2026-12-25T17:00:03.287Z",
   "timezone": "Asia/Kolkata",
   "market": "NSE",
   "provider": "NSE chart data via stock-nse-india",
@@ -435,7 +435,7 @@
     {
       "symbol": "M&M",
       "signal": "UNAVAILABLE",
-      "reason": "No 15m chart data returned",
+      "reason": "Request failed with status code 403 (https://www.nseindia.com/)",
       "price": null,
       "quote_price": null,
       "ema20": null,
